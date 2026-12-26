@@ -6,7 +6,7 @@ Phone at 1%: text lol to everything, screenshot nothing, fade mid-scroll like a 
 import os
 from pathlib import Path
 
-LINE = "At 1%, I will text 'lol' to everything, screenshot nothing, and fade out mid-scroll like a budget ghost."
+LINE = "At 1%, I'll text 'lol' to everything, screenshot nothing, and fade mid-scroll like a budget ghost."
 LIMIT = 159
 
 
