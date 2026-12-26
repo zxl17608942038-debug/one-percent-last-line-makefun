@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """One Percent, One Last Line - one-liner for the make.fun bounty.
 
-Phone at 1%: dimming screen, last words, tell the charger it was never about the cable.
+Phone at 1%: text lol to everything, screenshot nothing, fade mid-scroll like a budget ghost.
 """
 import os
 from pathlib import Path
 
-LINE = 'One percent left: tell my charger it was real, tell the group chat I saw everything, and let me die with the brightness down.'
+LINE = "At 1%, I will text 'lol' to everything, screenshot nothing, and fade out mid-scroll like a budget ghost."
 LIMIT = 159
 
 
