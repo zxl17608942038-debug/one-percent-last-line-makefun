@@ -6,7 +6,7 @@ Phone at 1%: dimming screen, last words, tell the charger it was never about the
 import os
 from pathlib import Path
 
-LINE = 'Tell my charger I loved it, tell the group chat I saw everything, and dim the lights - I am going out at one percent.'
+LINE = 'One percent left: tell my charger it was real, tell the group chat I saw everything, and let me die with the brightness down.'
 LIMIT = 159
 
 
