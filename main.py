@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One Percent, One Last Line - one-liner for the make.fun bounty.
 
-Phone at 1%: text lol to everything, screenshot nothing, fade mid-scroll like a budget ghost.
+Final words from a dying phone that chooses comedy over a charger hunt.
 """
 import os
 from pathlib import Path
